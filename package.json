@@ -28,10 +28,10 @@
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "eslint": "^10.14.0",
-    "eslint-config-next": "16.4.4",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "^10",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "sass": "1.107.1",
     "typescript": "~5.9.3"
   },
